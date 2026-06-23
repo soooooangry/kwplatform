@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Generated helper files
+run_vite.bat
+vite-start.js
+vite-start.mjs
+vite-*.log
+*.err
